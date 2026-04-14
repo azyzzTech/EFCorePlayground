@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="EFCorePlayground.ConsoleApp/EFCorePlayground.ConsoleApp.csproj" />
+    <Project Path="EFCorePlayground.Data/EFCorePlayground.Data.csproj" />
+    <Project Path="EFCorePlayground.Domain/EFCorePlayground.Domain.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="EFCorePlayground.Tests/EFCorePlayground.Tests.csproj" />
+  </Folder>
+</Solution>
